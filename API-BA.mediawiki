@@ -270,7 +270,7 @@ Array of care recipients (multiple recipients allowed):
 * '''Success (200)''':
 <pre>
 {
-  "registration_id": "12345"
+  "registration_id": "123456"
 }
 </pre>
 
