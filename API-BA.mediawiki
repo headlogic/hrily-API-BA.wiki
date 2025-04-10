@@ -1,29 +1,27 @@
-= API BA =
-
-== Authorization ==
+= Authorization =
 Authentication uses '''Basic Auth'''. Credentials (login/password) are provided by the administrators of the '''hrily''' platform.
 
-== Usage ==
+= Usage =
 Follows REST standards. Supported request types:
 * '''GET''' – Retrieve dictionary data
 * '''POST''' – Register a new client/family
 
-=== Request URL Structure ===
+== Request URL Structure ==
 <pre>https://<account_name>.hrily.com/api/ba/<locale>/<module></pre>
 Where:
 * <code><account_name></code> – Your account name on '''hrily.com'''
 * <code><locale></code> – Language (supported: <code>en</code>, <code>pl</code>, <code>de</code>)
 * <code><module></code> – Resource name
 
-== Endpoints ==
+= Endpoints =
 
-=== 1. Get Dictionary Data (Field Options) ===
-==== Request ====
+== 1. Get Dictionary Data (Field Options) ==
+=== Request ===
 * '''Method''': <code>GET</code>
 * '''URL''': <pre>https:<account_name>.hrily.com/api/ba/<locale>/customers/enums</pre>
 * '''Example''': <code>https://headlogic.hrily.com/api/ba/en/customers/enums</code>
 
-==== Response ====
+=== Response ===
 <pre>
 {
   "field_name": {
@@ -48,13 +46,13 @@ Where:
 }
 </pre>
 
-=== 2. Register New Client ===
-==== Request ====
+== 2. Register New Client ==
+=== Request ===
 * '''Method''': <code>POST</code>
 * '''URL''': <pre>https:<account_name>.hrily.com/api/ba/<locale>/customers</pre>
 * '''Example''': <code>https://headlogic.hrily.com/api/ba/en/customers</code>
 
-==== Request Body Structure ====
+=== Request Body Structure ===
 <pre>
 {
   "registration": {
@@ -67,7 +65,7 @@ Where:
 </pre>
 
 
-===== Customer Section =====
+==== Customer Section ====
 Contains all client data and requirements:
 
 * '''status''' - Client status (single-select from <code>enums["status"]</code>)
@@ -93,7 +91,7 @@ Contains all client data and requirements:
 * '''accommodation''' - Accommodation type (multi-select array from <code>enums["accommodation"]</code>)
 * '''accommodation_desc''' - Accommodation description (text field)
 
-===== Addresses Section =====
+==== Addresses Section ====
 Array of address objects (multiple addresses allowed):
 
 * '''address_type''' - Address type (multi-select array from <code>enums["address_type"]</code>)
@@ -103,7 +101,7 @@ Array of address objects (multiple addresses allowed):
 * '''street''' - Street name (text field)
 * '''number''' - Street number (text field)
 
-===== Contacts Section =====
+==== Contacts Section ====
 Array of contact persons (multiple contacts allowed):
 
 * '''relationship''' - Relationship to client (single-select from <code>enums["relationship"]</code>)
@@ -113,7 +111,7 @@ Array of contact persons (multiple contacts allowed):
 * '''region''', '''city''', '''post_code''', '''street''', '''number''' - Address details
 * '''comments''' - Additional notes (text field)
 
-===== Care Recipients Section =====
+==== Care Recipients Section ====
 Array of care recipients (multiple recipients allowed):
 
 * '''first_name''', '''last_name''' - Recipient's name (text fields)
@@ -268,7 +266,7 @@ Array of care recipients (multiple recipients allowed):
 }
 </pre>
 
-==== Responses ====
+=== Responses ===
 * '''Success (200)''':
 <pre>
 {
