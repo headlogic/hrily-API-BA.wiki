@@ -49,7 +49,7 @@ Where:
 == 2. Register New Client ==
 === Request ===
 * '''Method''': <code>POST</code>
-* '''URL''': <pre>https:<account_name>.hrily.com/api/ba/<locale>/customers</pre>
+* '''URL''': <pre>https://<account_name>.hrily.com/api/ba/<locale>/customers</pre>
 * '''Example''': <code>https://headlogic.hrily.com/api/ba/en/customers</code>
 
 === Request Body Structure ===
