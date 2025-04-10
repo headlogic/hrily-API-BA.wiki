@@ -18,7 +18,7 @@ Where:
 == 1. Get Dictionary Data (Field Options) ==
 === Request ===
 * '''Method''': <code>GET</code>
-* '''URL''': <pre>https:<account_name>.hrily.com/api/ba/<locale>/customers/enums</pre>
+* '''URL''': <pre>https://<account_name>.hrily.com/api/ba/<locale>/customers/enums</pre>
 * '''Example''': <code>https://headlogic.hrily.com/api/ba/en/customers/enums</code>
 
 === Response ===
