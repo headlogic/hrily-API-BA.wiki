@@ -7,9 +7,9 @@ Follows REST standards. Supported request types:
 * '''POST''' – Register a new client/family
 
 == Request URL Structure ==
-<pre>https://<account_name>.hrily.com/api/ba/<locale>/<module></pre>
+<pre>https://<account_name>.hrily.app/api/ba/<locale>/<module></pre>
 Where:
-* <code><account_name></code> – Your account name on '''hrily.com'''
+* <code><account_name></code> – Your account name on '''hrily.app'''
 * <code><locale></code> – Language (supported: <code>en</code>, <code>pl</code>, <code>de</code>)
 * <code><module></code> – Resource name
 
@@ -18,8 +18,8 @@ Where:
 == 1. Get Dictionary Data (Field Options) ==
 === Request ===
 * '''Method''': <code>GET</code>
-* '''URL''': <pre>https://<account_name>.hrily.com/api/ba/<locale>/customers/enums</pre>
-* '''Example''': <code>https://headlogic.hrily.com/api/ba/en/customers/enums</code>
+* '''URL''': <pre>https://<account_name>.hrily.app/api/ba/<locale>/customers/enums</pre>
+* '''Example''': <code>https://headlogic.hrily.app/api/ba/en/customers/enums</code>
 
 === Response ===
 <pre>
@@ -49,8 +49,8 @@ Where:
 == 2. Register New Client ==
 === Request ===
 * '''Method''': <code>POST</code>
-* '''URL''': <pre>https://<account_name>.hrily.com/api/ba/<locale>/customers</pre>
-* '''Example''': <code>https://headlogic.hrily.com/api/ba/en/customers</code>
+* '''URL''': <pre>https://<account_name>.hrily.app/api/ba/<locale>/customers</pre>
+* '''Example''': <code>https://headlogic.hrily.app/api/ba/en/customers</code>
 
 === Request Body Structure ===
 <pre>
